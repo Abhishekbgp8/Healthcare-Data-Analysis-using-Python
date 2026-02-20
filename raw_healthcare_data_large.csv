@@ -1,0 +1,202 @@
+id,patient_name,age,symptoms,visit_date,billed_amount
+39,Jerry,NaN,"fever,cough",2024/12/0,800.00
+29,Sarah ,NaN,"fever, fever",,
+15,Jerry / Arun,NaN,body pain,,500
+43,Robert / Tom,25,,2024/13/21,900
+8,Amit,25,,,700rs
+21,Jane Doe,twenty,,,750rs
+39,John Doe, 45 ,,,950/960
+19,Sarah,33,headache; nausea,not available,900
+23,Robert , 45 ,,2024/02/30,1000
+11,Amit ,NaN,"fever,cough",2024/9/34,
+11,Jane Doe ,32/33,"fever,cough",2024/02/30,500
+11,Jane Doe ,32/33,"fever,cough",2024/02/30,500
+24,Robert,,cold,2024/4/15,1000
+36,Priya / Tom,NaN,,2024/02/30,500
+40,Jerry , 45 ,,2024/4/11,700rs
+24,John Doe ,32/33,body pain,2024/8/26,1000
+3,Rohit,33,cold,,700rs
+22,Tom ,twenty,fever | cold,not available,1000
+2,Meena,25,fever | cold,2024/02/30,500
+24,Chris,,,,700rs
+44,Sarah,NaN,fever | cold,2024/12/7,750rs
+30,Tom, 45 ,headache; nausea,2024/02/30,nine hundred
+38,Tom / Priya,33,cough / cold,not available,1000
+2,John Doe ,twenty,,,950/960
+21,Rohit ,,,2024/13/5,500
+33,Mike / Chris, 45 ,headache; nausea,2024/02/30,700rs
+12,Sneha / Tom, 45 ,,2024/02/30,
+22,Mike / Meena,32/33,,2024/02/30,950/960
+44,Chris ,30 years,fever | cold,2024/02/30,700rs
+25,Amit ,32/33,cold,2024/9/29,750rs
+49,Amit, 45 ,"fever,cough",2024/02/30,1000
+27,Sarah / Amit,25,nausea / vomiting,,1000
+42,Tom / Arun,NaN,fever | cold,2024/2/7,
+28,John Doe,25,"fever, fever",,950/960
+16,Jane Doe,twenty,,,750rs
+15,Jane Doe,32/33,cold,2024/7/11,
+47,Sneha,NaN,nausea / vomiting,not available,950/960
+44,Chris ,32/33,body pain,not available,900
+3,Amit,twenty,cold,2024/1/5,800.00
+37,Amit / John Doe,33,fever | cold,2024/02/30,700rs
+7,Tom / Mike,33,"fever,cough",,1000
+21,Arun ,,cold,not available,
+9,Chris ,,body pain,2024/14/3,700rs
+39,Jane Doe,,cough / cold,,500
+18,Chris ,30 years,cough / cold,2024/02/30,
+4,Chris,30 years,body pain,not available,nine hundred
+25,Priya / Tom,32/33,headache; nausea,2024/02/30,
+14,Sneha / Sarah,32/33,nausea / vomiting,,600 INR
+9,Mike,twenty,fever | cold,,700rs
+26,Chris,NaN,fever | cold,,nine hundred
+2,Priya ,,"fever,cough",not available,600 INR
+20,Amit ,twenty,,2024/12/26,nine hundred
+28,Mike , 45 ,cold,2024/02/30,700rs
+47,Jerry, 45 ,,2024/02/30,900
+7,John Doe ,30 years,,,950/960
+44,Sarah ,33,fever | cold,2024/2/3,nine hundred
+8,John Doe ,,"fever,cough",not available,
+47,Arun ,,fever | cold,2024/02/30,1000
+35,Sarah / Arun,32/33,headache; nausea,,1000
+14,Jerry ,30 years,,not available,700rs
+17,Amit / Sarah, 45 ,cough / cold,2024/6/1,750rs
+36,Priya,32/33,fever | cold,,900
+40,Mike / Jerry,32/33,cold,not available,500
+4,John Doe,25,fever | cold,not available,950/960
+2,Jerry / Meena,twenty,headache; nausea,2024/02/30,800.00
+6,Amit,33,"fever,cough",2024/02/30,500
+42,Arun / Amit,,cough / cold,2024/02/30,
+4,Meena ,30 years,nausea / vomiting,,700rs
+29,Sneha ,25,,2024/2/28,800.00
+18,Mike / Sneha,NaN,,,1000
+26,Arun ,30 years,cold,2024/02/30,700rs
+44,Rohit,33,"fever,cough",2024/02/30,
+34,Sarah, 45 ,,2024/11/23,nine hundred
+10,Meena / Mike,32/33,,2024/6/10,800.00
+36,Mike / Priya,NaN,,not available,750rs
+14,Robert , 45 ,cough / cold,2024/13/14,900
+31,Rohit / Sneha,NaN,"fever, fever",2024/12/1,600 INR
+48,Chris ,25,cold,not available,750rs
+15,Chris / Rohit,30 years,,2024/5/26,nine hundred
+8,Priya ,32/33,cold,,900
+14,Sneha ,30 years,body pain,,750rs
+23,Jane Doe,,cough / cold,not available,500
+40,Sneha / Sarah, 45 ,fever | cold,2024/02/30,600 INR
+21,Sneha / John Doe,33,headache; nausea,2024/11/34,950/960
+16,Amit,NaN,body pain,not available,900
+45,Sarah ,32/33,,not available,750rs
+18,Mike ,32/33,,not available,800.00
+47,Robert / Chris, 45 ,cough / cold,2024/13/10,500
+24,Rohit,33,headache; nausea,2024/02/30,600 INR
+26,John Doe ,twenty,cold,2024/4/17,800.00
+25,Priya / Tom,33,body pain,2024/14/25,500
+45,John Doe ,30 years,nausea / vomiting,2024/7/23,
+41,Sarah , 45 ,,not available,600 INR
+29,Jerry , 45 ,body pain,not available,500
+15,John Doe ,25,,2024/7/28,750rs
+45,Tom / Sarah,25,headache; nausea,2024/13/9,1000
+1,Jerry ,NaN,,,600 INR
+25,Chris ,NaN,nausea / vomiting,not available,950/960
+7,Tom ,25,,2024/02/30,600 INR
+9,Mike ,NaN,,2024/7/0,700rs
+24,Tom,32/33,nausea / vomiting,2024/3/17,800.00
+1,Mike / Chris,30 years,"fever,cough",2024/02/30,500
+44,Chris / Tom,30 years,fever | cold,,700rs
+8,Meena ,32/33,fever | cold,2024/02/30,700rs
+24,Chris ,twenty,fever | cold,2024/9/17,950/960
+11,Priya ,32/33,cold,2024/02/30,500
+17,Arun,32/33,"fever, fever",not available,700rs
+8,Rohit,33,cough / cold,2024/3/16,800.00
+35,Arun ,32/33,,2024/02/30,
+35,Meena,33,"fever, fever",,500
+33,Jerry ,twenty,fever | cold,not available,1000
+5,Robert / Arun, 45 ,cold,not available,800.00
+42,Jerry,33,fever | cold,,
+39,Arun / Jerry,twenty,,not available,750rs
+41,Jane Doe / Meena,,,2024/5/14,
+28,Sneha / Tom,30 years,"fever,cough",not available,700rs
+7,Amit / Tom,33,,2024/5/3,600 INR
+9,Arun , 45 ,body pain,not available,500
+8,Mike / Sneha,twenty,cough / cold,not available,950/960
+12,Sneha / Tom,twenty,,2024/5/6,950/960
+34,John Doe / Tom,NaN,"fever,cough",2024/02/30,
+33,Jerry ,NaN,nausea / vomiting,,750rs
+48,John Doe / Amit,30 years,cold,2024/02/30,700rs
+23,Sarah,25,nausea / vomiting,,900
+24,Jerry / John Doe, 45 ,headache; nausea,2024/13/18,1000
+37,Rohit / Robert,NaN,"fever,cough",2024/9/27,nine hundred
+35,Amit,25,fever | cold,2024/5/25,950/960
+44,Amit ,twenty,,2024/5/26,900
+40,Jane Doe / Rohit,32/33,headache; nausea,,700rs
+22,Chris / Sarah,32/33,headache; nausea,not available,1000
+27,Rohit ,32/33,cold,2024/02/30,750rs
+35,John Doe / Rohit,,,2024/14/35,nine hundred
+1,Priya ,NaN,"fever,cough",2024/11/15,nine hundred
+35,Amit,32/33,fever | cold,,
+37,Robert ,33,nausea / vomiting,,800.00
+47,Tom,33,,,900
+14,Mike / Priya,25,nausea / vomiting,not available,600 INR
+3,Meena / Mike,32/33,"fever, fever",not available,750rs
+1,Jerry ,30 years,"fever,cough",not available,750rs
+5,Arun ,30 years,,,
+26,Mike / Meena, 45 ,nausea / vomiting,2024/1/32,500
+14,John Doe ,twenty,,2024/02/30,1000
+39,Sarah,twenty,nausea / vomiting,2024/1/16,750rs
+27,Priya ,30 years,,not available,500
+9,Rohit,NaN,"fever,cough",,750rs
+15,Chris / Sarah,NaN,"fever, fever",2024/02/30,800.00
+15,Jerry / Chris,25,,2024/3/22,800.00
+26,Sarah,NaN,"fever,cough",not available,800.00
+42,John Doe ,,cold,2024/10/11,
+13,Sarah ,25,,,500
+32,Arun / Priya, 45 ,body pain,,1000
+39,Sarah,25,,not available,950/960
+49,Sarah ,,,not available,700rs
+32,Jane Doe,twenty,,2024/13/16,1000
+4,Sarah ,33,nausea / vomiting,,500
+30,Amit / Mike,32/33,nausea / vomiting,,500
+37,Priya / Arun,25,"fever, fever",2024/14/21,800.00
+23,John Doe,,"fever,cough",2024/02/30,750rs
+39,Chris ,NaN,nausea / vomiting,not available,800.00
+45,Arun ,25,body pain,,800.00
+15,Jerry,32/33,"fever, fever",2024/1/7,800.00
+43,Jerry,30 years,nausea / vomiting,not available,700rs
+29,Rohit / John Doe,,,,1000
+36,Priya,NaN,nausea / vomiting,,500
+13,Sarah ,33,fever | cold,2024/02/30,1000
+32,Amit,NaN,,2024/02/30,700rs
+7,Arun,25,nausea / vomiting,,700rs
+22,Jane Doe ,NaN,body pain,not available,750rs
+28,Sneha ,25,cough / cold,2024/5/2,600 INR
+2,Mike,NaN,cough / cold,not available,600 INR
+42,Meena , 45 ,headache; nausea,2024/02/30,800.00
+45,Jerry,twenty,cough / cold,2024/02/30,600 INR
+6,Jane Doe / Priya,NaN,,not available,nine hundred
+28,Sneha / Jerry,33,cough / cold,2024/02/30,1000
+28,Jerry / Arun,30 years,,2024/6/16,600 INR
+44,Meena ,32/33,fever | cold,,500
+44,Arun ,twenty,body pain,2024/12/35,900
+20,Chris / Robert,twenty,"fever, fever",,950/960
+30,Sneha / Sarah,twenty,"fever, fever",2024/02/30,nine hundred
+11,Sarah / Chris,twenty,cold,2024/7/6,900
+28,Rohit ,NaN,fever | cold,2024/02/30,700rs
+25,Jane Doe ,,,,700rs
+39,Rohit , 45 ,nausea / vomiting,,800.00
+33,Meena,30 years,"fever, fever",2024/4/28,800.00
+1,Priya,NaN,,2024/02/30,500
+27,Sarah , 45 ,nausea / vomiting,not available,750rs
+13,Arun / Tom, 45 ,nausea / vomiting,not available,750rs
+41,Tom / Rohit,twenty,cold,2024/14/7,800.00
+3,Meena / Tom,NaN,fever | cold,2024/7/16,800.00
+39,Tom ,32/33,cough / cold,not available,600 INR
+6,Priya / Jerry,30 years,body pain,not available,600 INR
+8,Tom , 45 ,headache; nausea,2024/02/30,
+27,Mike,NaN,"fever, fever",2024/8/25,500
+9,Arun / Priya,33,fever | cold,,nine hundred
+37,Sarah / Tom,25,headache; nausea,2024/6/25,
+33,Jerry,33,fever | cold,2024/13/33,750rs
+42,Robert / Jerry,25,cold,2024/02/30,750rs
+44,Priya,33,nausea / vomiting,not available,950/960
+24,Tom / Chris,twenty,cough / cold,,950/960
+15,Rohit ,32/33,fever | cold,2024/02/30,
+32,Arun / Tom,,,not available,800.00
